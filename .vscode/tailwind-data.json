@@ -1,0 +1,21 @@
+{
+    "version": 1.1,
+    "atDirectives": [
+        {
+            "name": "@theme",
+            "description": "Tailwind CSS theme registration"
+        },
+        {
+            "name": "@import",
+            "description": "Standard import with Tailwind support"
+        },
+        {
+            "name": "@utility",
+            "description": "Tailwind CSS utility registration"
+        },
+        {
+            "name": "@variant",
+            "description": "Tailwind CSS variant registration"
+        }
+    ]
+}
